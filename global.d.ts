@@ -20,6 +20,10 @@ declare module 'react/jsx-runtime' {
 declare module 'next' {
   // Minimal Metadata type used in app/layout.tsx
   export type Metadata = { [key: string]: any }
+  export namespace MetadataRoute {
+    export type Sitemap = import('next/dist/lib/metadata/types/metadata-interface').MetadataRoute.Sitemap
+    export type Robots = import('next/dist/lib/metadata/types/metadata-interface').MetadataRoute.Robots
+  }
 }
 
 declare module 'next/link' {
