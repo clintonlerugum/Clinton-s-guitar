@@ -55,7 +55,7 @@ export default function StoreFooter() {
         <div>
           <div className="font-semibold text-accent">Navigate</div>
           <ul className="mt-3 space-y-2 text-sm text-gray-300">
-            <li><a href="/shop">Shop</a></li><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li>
+            <li><a href="/shop">Shop</a></li><li><a href="/about">About</a></li><li><a href="/guitar-lessons-juja-thika-road">Guitar lessons</a></li><li><a href="/contact">Contact</a></li>
           </ul>
         </div>
         <div>

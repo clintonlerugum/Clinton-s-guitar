@@ -410,6 +410,183 @@ main {
   .desktop-nav { gap: 14px; }
 }
 
+.guitar-lessons-page {
+  --lessons-cream: #fdf8f0;
+  --lessons-paper: #fffdf9;
+  --lessons-brown: #3b2412;
+  --lessons-muted: #705e4d;
+  --lessons-gold: #b68b4b;
+  overflow: hidden;
+  padding: clamp(14px, 2.5vw, 30px);
+  border: 1px solid rgba(182, 139, 75, .2);
+  border-radius: 18px;
+  background: var(--lessons-cream);
+  color: var(--lessons-brown);
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.guitar-lessons-page h1,
+.guitar-lessons-page h2,
+.guitar-lessons-page h3,
+.guitar-lessons-page p { margin-top: 0; }
+
+.lessons-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 18px;
+  color: #806b56;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  font-size: 11px;
+}
+
+.lessons-breadcrumb a { color: #76552d; text-decoration: underline; text-underline-offset: 3px; }
+
+.guitar-lessons-page > .lessons-hero {
+  position: relative;
+  display: grid;
+  min-height: 390px;
+  grid-template-columns: minmax(0, 1.5fr) minmax(180px, .5fr);
+  align-items: center;
+  gap: 28px;
+  overflow: hidden;
+  padding: clamp(30px, 6vw, 70px);
+  border: 1px solid rgba(255, 255, 255, .13);
+  border-radius: 14px;
+  background:
+    radial-gradient(ellipse at 82% 45%, rgba(182, 139, 75, .21), transparent 34%),
+    linear-gradient(125deg, #3b2412, #25180f 72%, #332315);
+  color: var(--lessons-cream);
+}
+
+.lessons-hero-copy { position: relative; z-index: 1; max-width: 720px; }
+.lessons-eyebrow { display: block; margin-bottom: 10px; color: #977044; font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10px; font-weight: 700; letter-spacing: .16em; line-height: 1.5; text-transform: uppercase; }
+.lessons-hero .lessons-eyebrow { color: #e3c28e; }
+.lessons-hero h1 { max-width: 760px; margin-bottom: 17px; color: #fffaf1; font-size: clamp(35px, 5vw, 62px); font-weight: 600; letter-spacing: -.035em; line-height: 1.08; }
+.lessons-hero-copy > p:not(.lessons-hero-note) { max-width: 670px; margin-bottom: 24px; color: rgba(253, 248, 240, .82); font-family: 'Inter', 'Segoe UI', sans-serif; font-size: clamp(13px, 1.5vw, 16px); line-height: 1.8; }
+.lessons-hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.lessons-button { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; gap: 10px; padding: 0 16px; border: 1px solid transparent; border-radius: 6px; font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 11px; font-weight: 700; transition: background .2s ease, border-color .2s ease, transform .2s ease; }
+.lessons-button:hover { transform: translateY(-2px); }
+.lessons-button-primary { border-color: #e1c28e; background: #e1c28e; color: #2c1c10; }
+.lessons-button-primary:hover { border-color: #f0d7ab; background: #f0d7ab; }
+.lessons-button-secondary { border-color: rgba(253, 248, 240, .34); background: rgba(253, 248, 240, .06); color: #fdf8f0; }
+.lessons-button-secondary:hover { background: rgba(253, 248, 240, .13); }
+.lessons-hero-note { margin: 15px 0 0; color: rgba(253, 248, 240, .63); font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10px; }
+.lessons-hero-mark { display: flex; min-height: 230px; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #d3b27e; opacity: .84; }
+.lessons-hero-mark svg { width: min(100%, 150px); height: 170px; filter: drop-shadow(0 10px 24px rgba(0, 0, 0, .2)); }
+.lessons-hero-mark-top,
+.lessons-hero-mark-bottom { color: rgba(240, 218, 180, .78); font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 8px; letter-spacing: .2em; }
+.lessons-hero-scroll { position: absolute; right: 24px; bottom: 18px; display: flex; align-items: center; gap: 8px; color: rgba(253, 248, 240, .68); font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 9px; }
+
+.lessons-section { margin-top: clamp(42px, 6vw, 70px); }
+.lessons-section-heading { max-width: 720px; margin: 0 auto 25px; text-align: center; }
+.lessons-section-heading h2,
+.lessons-why-heading h2,
+.lessons-areas h2,
+.lessons-booking h2 { margin-bottom: 10px; color: var(--lessons-brown); font-size: clamp(25px, 3.4vw, 39px); font-weight: 600; letter-spacing: -.025em; line-height: 1.15; }
+.lessons-section-heading > p,
+.lessons-section-heading-row > p { margin: 0; color: var(--lessons-muted); font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 12px; line-height: 1.7; }
+.lessons-format-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.lessons-format-card { min-width: 0; padding: clamp(20px, 3vw, 30px); border: 1px solid rgba(94, 62, 33, .13); border-radius: 10px; background: var(--lessons-paper); box-shadow: 0 8px 24px rgba(59, 36, 18, .045); }
+.lessons-card-number,
+.lessons-price-label { display: block; margin-bottom: 12px; color: #987448; font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 9px; font-weight: 700; letter-spacing: .14em; }
+.lessons-format-card h3 { margin-bottom: 9px; color: var(--lessons-brown); font-size: 22px; font-weight: 600; }
+.lessons-format-card p { margin-bottom: 18px; color: var(--lessons-muted); font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 11px; line-height: 1.8; }
+.lessons-format-card a { color: #76552d; font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10px; font-weight: 700; }
+.lessons-format-card a span { margin-left: 5px; color: var(--lessons-gold); }
+
+.lessons-section-heading-row { display: flex; max-width: none; align-items: end; justify-content: space-between; gap: 24px; text-align: left; }
+.lessons-section-heading-row > p { max-width: 360px; padding-bottom: 4px; }
+.lessons-topic-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.lessons-topic-card { display: grid; min-width: 0; grid-template-columns: 35px minmax(0, 1fr) 24px; align-items: start; gap: 12px; padding: 19px; border: 1px solid rgba(94, 62, 33, .11); border-radius: 9px; background: rgba(255, 253, 249, .7); }
+.lessons-topic-number { padding-top: 2px; color: #a88655; font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10px; font-weight: 700; }
+.lessons-topic-card h3 { margin-bottom: 6px; color: var(--lessons-brown); font-size: 17px; font-weight: 600; }
+.lessons-topic-card p { margin: 0; color: var(--lessons-muted); font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10px; line-height: 1.75; }
+.lessons-topic-mark { color: #b68b4b; font-size: 18px; text-align: right; }
+
+.lessons-pricing { padding: clamp(22px, 4vw, 44px); border: 1px solid rgba(94, 62, 33, .1); border-radius: 12px; background: #f7efe3; }
+.lessons-pricing .lessons-section-heading { margin-bottom: 22px; }
+.lessons-pricing-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.lessons-price-card { min-width: 0; padding: 21px; border: 1px solid rgba(94, 62, 33, .14); border-radius: 9px; background: var(--lessons-paper); }
+.lessons-price-card-featured { border-color: rgba(182, 139, 75, .55); box-shadow: 0 8px 24px rgba(108, 76, 36, .09); }
+.lessons-price-card h3 { margin: 0 0 5px; color: var(--lessons-brown); font-size: clamp(25px, 3vw, 34px); font-weight: 600; letter-spacing: -.03em; }
+.lessons-price-card h3 span { color: #886b46; font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0; }
+.lessons-price-card p { min-height: 22px; margin: 0 0 16px; color: var(--lessons-muted); font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10px; }
+.lessons-price-card a { display: inline-flex; align-items: center; gap: 7px; color: #72512a; font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10px; font-weight: 700; }
+.lessons-price-card a span { color: var(--lessons-gold); }
+.lessons-price-note { margin: 14px 0 0; color: #786651; font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 9px; text-align: center; }
+
+.lessons-why { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(24px, 6vw, 72px); padding: clamp(22px, 4vw, 40px); border-radius: 12px; background: #3b2412; color: var(--lessons-cream); }
+.lessons-why-heading { align-self: center; }
+.lessons-why-heading .lessons-eyebrow { color: #d5b681; }
+.lessons-why-heading h2 { color: #fffaf1; }
+.lessons-why-heading > p { margin: 0; color: rgba(253, 248, 240, .7); font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 11px; line-height: 1.7; }
+.lessons-why-list { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+.lessons-why-list li { display: flex; align-items: flex-start; gap: 13px; padding: 12px 0; border-top: 1px solid rgba(253, 248, 240, .14); }
+.lessons-why-list li:first-child { border-top: 0; }
+.lessons-why-list li > span { padding-top: 2px; color: #d5b681; font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 9px; }
+.lessons-why-list strong { color: #fff8eb; font-size: 14px; font-weight: 600; }
+.lessons-why-list p { margin: 3px 0 0; color: rgba(253, 248, 240, .66); font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 9px; line-height: 1.6; }
+
+.lessons-areas { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); align-items: center; gap: 28px; padding-bottom: clamp(20px, 3vw, 34px); border-bottom: 1px solid rgba(94, 62, 33, .16); }
+.lessons-areas h2 { font-size: clamp(24px, 3vw, 34px); }
+.lessons-areas > div > p { max-width: 470px; margin: 0; color: var(--lessons-muted); font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10px; line-height: 1.8; }
+.lessons-area-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.lessons-area-list li { padding: 7px 10px; border: 1px solid rgba(94, 62, 33, .13); border-radius: 99px; background: rgba(255, 253, 249, .78); color: #60472d; font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 9px; }
+
+.lessons-faq-list { max-width: 850px; margin: 0 auto; border-top: 1px solid rgba(94, 62, 33, .16); }
+.lessons-faq-item { border-bottom: 1px solid rgba(94, 62, 33, .16); }
+.lessons-faq-item summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 3px; color: var(--lessons-brown); cursor: pointer; font-size: 15px; font-weight: 600; list-style: none; }
+.lessons-faq-item summary::-webkit-details-marker { display: none; }
+.lessons-faq-item summary span { color: #a17b48; font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 18px; font-weight: 400; }
+.lessons-faq-item[open] summary span { transform: rotate(45deg); }
+.lessons-faq-item > p { max-width: 760px; margin: -2px 0 16px; color: var(--lessons-muted); font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10px; line-height: 1.8; }
+
+.lessons-booking { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: clamp(42px, 6vw, 70px); padding: clamp(24px, 4vw, 42px); border: 1px solid rgba(182, 139, 75, .34); border-radius: 12px; background: linear-gradient(110deg, #f3e8d6, #fbf3e7); }
+.lessons-booking .lessons-eyebrow { margin-bottom: 7px; }
+.lessons-booking h2 { margin-bottom: 7px; font-size: clamp(24px, 3.5vw, 38px); }
+.lessons-booking p { margin: 0; color: var(--lessons-muted); font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10px; line-height: 1.7; }
+.lessons-button-booking { flex: 0 0 auto; border-color: #3b2412; background: #3b2412; color: #fdf8f0; }
+.lessons-button-booking:hover { border-color: #52361f; background: #52361f; }
+.lessons-internal-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 24px; margin-top: 22px; }
+.lessons-internal-links a { color: #76552d; font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 9px; text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 760px) {
+  .guitar-lessons-page { padding: 12px; border-radius: 13px; }
+  .guitar-lessons-page > .lessons-hero { min-height: 0; grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 32px 24px 48px; }
+  .lessons-hero-mark { position: absolute; right: 10px; bottom: 16px; min-height: 0; opacity: .2; }
+  .lessons-hero-mark svg { width: 100px; height: 120px; }
+  .lessons-hero-mark-top,
+  .lessons-hero-mark-bottom { display: none; }
+  .lessons-hero-copy { max-width: 620px; }
+  .lessons-hero h1 { max-width: 550px; font-size: clamp(34px, 8vw, 48px); }
+  .lessons-hero-copy > p:not(.lessons-hero-note) { max-width: 520px; }
+  .lessons-hero-actions { position: relative; z-index: 1; }
+  .lessons-hero-scroll { right: 15px; bottom: 13px; }
+  .lessons-topic-list { grid-template-columns: 1fr; }
+  .lessons-why,
+  .lessons-areas { grid-template-columns: 1fr; }
+  .lessons-why { gap: 17px; }
+}
+
+@media (max-width: 560px) {
+  .lessons-breadcrumb { margin-bottom: 12px; font-size: 9px; }
+  .guitar-lessons-page > .lessons-hero { padding: 27px 19px 48px; }
+  .lessons-hero h1 { font-size: clamp(32px, 10vw, 42px); }
+  .lessons-hero-actions { align-items: stretch; flex-direction: column; max-width: 310px; }
+  .lessons-button { width: 100%; }
+  .lessons-format-grid,
+  .lessons-pricing-grid { grid-template-columns: 1fr; }
+  .lessons-format-card { padding: 20px; }
+  .lessons-section-heading-row { align-items: flex-start; flex-direction: column; gap: 7px; }
+  .lessons-section-heading-row > p { max-width: 440px; }
+  .lessons-pricing { padding: 20px 14px; }
+  .lessons-price-card { padding: 18px; }
+  .lessons-price-card p { min-height: 0; }
+  .lessons-booking { align-items: stretch; flex-direction: column; }
+  .lessons-internal-links { gap: 10px 16px; }
+}
+
 .customer-dashboard { width: 100%; max-width: 1380px; min-width: 0; margin: 0 auto; color: #ece9e3; }
 .customer-dashboard-layout { display: grid; grid-template-columns: minmax(170px, 205px) minmax(0, 1fr); align-items: start; gap: clamp(18px, 2.5vw, 30px); }
 .customer-account-sidebar { position: sticky; top: 88px; display: grid; gap: 18px; min-width: 0; padding: 15px; border: 1px solid rgba(255,255,255,.09); border-radius: 14px; background: linear-gradient(145deg, rgba(32,29,25,.92), rgba(17,20,24,.94)); box-shadow: 0 14px 36px rgba(0,0,0,.2); }
